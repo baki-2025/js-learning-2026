@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Temporal VS Date</h1>
+<p>In the JavaScript Date object, January is month 0 and December is month 11.</p>
+
+<p id="demo"></p>
+
+<script>
+// May 17, 2026:
+let date = new Date(2026, 4, 17);
+
+document.getElementById("demo").innerHTML = date.toString();
+</script>
+
+</body>
+</html>
