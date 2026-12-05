@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Temporal Duration</h1>
+<h2>The from() Method</h2>
+
+<p>Create a duration using an object literal like {days:7, hours:2}.</p>
+
+<p id="demo"></p>
+
+<script>
+// Create a Duration object
+const duration = Temporal.Duration.from({days:7, hours:2});
+
+document.getElementById("demo").innerHTML =
+"The duration is " + duration.toString() + "<br><br>" +
+duration.days + " days <br>" +
+duration.hours + " hours";
+
+</script>
+
+</body>
+</html>
