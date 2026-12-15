@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Functions</h1>
+<h2>The call() Method</h2>
+<p>This example calls the greeting method, using it on person3:</p>
+
+<p id="demo"></p>
+
+<script>
+const person1 = { name: "John" };
+const person2 = { name: "Paul" };
+const person3 = { name: "Ringo" };
+
+// Function to return a greeting
+function greet(greeting) {
+  return greeting + " " + this.name;
+}
+
+let message = greet.call(person3, "Hello");
+
+document.getElementById("demo").innerHTML = message;
+</script>
+
+</body>
+</html>
+
