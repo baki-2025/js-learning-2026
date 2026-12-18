@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript JSON</h1>
+<h2>The JSON.parse() Method</h2>
+<p>The JSON.parse() method converts a JSON text into a JavaScript value.</p>
+
+<p id="demo"></p>
+
+<script>
+// JSON text
+const text = '{"name":"John", "age":30, "city":"New York"}';
+
+// Parse the JSON text
+const person = JSON.parse(text);
+
+document.getElementById("demo").textContent =
+person.name + ", " + person.age + ", " + person.city;
+</script>
+
+</body>
+</html>
