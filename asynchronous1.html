@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript AbortController</h1>
+
+<p id="demo"></p>
+
+<script>
+const controller = new AbortController();
+
+// Async function to download a file
+async function loadFile(file) {
+  try {
+    const response = await fetch(file, {
+      signal: controller.signal
+    });
+
+    myDisplayer(await response.text());
+
+  } catch(err) {
+    if (err.name == "AbortError") {
+      myDisplayer("Download canceled");
+    }
+  }
+}
+
+// Call the async function
+loadFile("fetch.txt");
+
+// Function to display any text
+function myDisplayer(text) {
+  let demo = document.getElementById("demo"); 
+  demo.innerHTML = text;
+}
+</script>
+
+</body>
+</html>
