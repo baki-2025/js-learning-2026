@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Debugging</h1>
+<h2>ReferenceError</h2>
+<p>The error is shown below.</p>
+
+<p id="demo"></p>
+
+<script>
+window.onerror = function(message) {
+  document.getElementById("demo").textContent = message;
+};
+</script>
+
+<script>
+console.log(myValue);
+</script>
+
+</body>
+</html>
